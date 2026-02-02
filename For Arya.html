@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bouquet for Arya</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background-color: #d718bb;
+
+            text-align: center;
+
+        }
+
+        .bouquet {
+
+            margin: 50px auto;
+
+            position: relative;
+
+        }
+
+        .rose {
+
+            position: relative;
+
+            width: 100px;
+
+            height: 100px;
+
+            margin: 0 auto;
+
+            animation: bloom 1s forwards;
+
+        }
+
+        .petal {
+
+            position: absolute;
+
+            width: 50px;
+
+            height: 50px;
+
+            border-radius: 50%;
+
+            background-color: #ff69b4;
+
+        }
+
+        .petal1 { top: 0; left: 25px; }
+
+        .petal2 { top: 25px; left: 50px; }
+
+        .petal3 { top: 50px; left: 25px; }
+
+        .petal4 { top: 25px; left: ; }
+
+        .center {
+
+            position: absolute;
+
+            top: 25px;
+
+            left: 25px;
+
+            width: 50px;
+
+            height: 50px;
+
+            border-radius: 50%;
+
+            background-color: #ff0000;
+
+        }
+
+        .heart {
+
+            position: absolute;
+
+            width: 100px;
+
+            height: 100px;
+
+            background-color: #ff0000;
+
+            transform: rotate(45deg);
+
+            opacity: 0;
+
+            animation: float 10s infinite;
+
+        }
+
+        .heart1 { top: -20px; left: 20px; animation-delay: 0s; }
+
+        .heart2 { top: -30px; bottom: 50px; animation-delay: 0.5s; }
+
+        .heart3 { top: -20px; left: 80px; animation-delay: 1s; }
+
+        .heart4 { top: -20px; right: 80px; animation-delay: 1s; }
+
+        .heart5 { top: -20px; right: 80px; animation-delay: 1s; }
+
+        .heart6 { top: -20px; right: 80px; animation-delay: 1s; }
+
+        .heart7 { top: -20px; left: 80px; animation-delay: 1s; }
+
+        .heart8 { top: -20px; bottom: 80px; animation-delay: 1s; }
+
+
+
+        @keyframes bloom {
+
+            0% { transform: scale(0.5); }
+
+            100% { transform: scale(1); }
+
+        }
+
+        @keyframes float {
+
+            0% { opacity: 0; transform: translateY(0) rotate(45deg); }
+
+            50% { opacity: 1; transform: translateY(-10px) rotate(45deg); }
+
+            100% { opacity: 0; transform: translateY(-20px) rotate(45deg); }
+
+        }
+
+        .message {
+
+            font-size: 50px;
+
+            font-weight: bold;
+
+            color: #fcf3f7;
+
+            opacity: 0;
+
+            animation: show 5s forwards 2s;
+
+        }
+
+        @keyframes show {
+
+            0% { opacity: 0; }
+
+            100% { opacity: 1; }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Bouquet for Arya 💐</h1>
+
+    <div class="bouquet">
+
+        <div class="rose">
+
+            <div class="petal petal1"></div>
+
+            <div class="petal petal2"></div>
+
+            <div class="petal petal3"></div>
+
+            <div class="petal petal4"></div>
+
+            <div class="center"></div>
+
+        </div>
+
+        <div class="heart heart1"></div>
+
+        <div class="heart heart2"></div>
+
+        <div class="heart heart3"></div>
+
+        <div class="heart heart3"></div>
+
+        <div class="heart heart4"></div>
+
+        <div class="heart heart5"></div>
+
+        <div class="heart heart6"></div>
+
+        <div class="heart heart7"></div>
+
+        <div class="heart heart8"></div>
+
+    </div>
+
+    <div class="message">For Arya 🌹🌺🌷
+🌼</div>
+
+</body>
+
+</html>
